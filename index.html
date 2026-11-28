@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luna Boutique, tienda de ropa y moda para todos los estilos.">
+    <title>Luna Boutique | Tienda de ropa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="logo">LUNA<span> BOUTIQUE</span></div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#inicio">Inicio</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#productos">Colección</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <button class="cart-button" id="openCart">
+            🛍️ Carrito <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="subtitle">NUEVA TEMPORADA 2026</p>
+            <h1>Viste como eres,<br><span>brilla como nunca.</span></h1>
+            <p>
+                Descubre prendas únicas que reflejan tu personalidad.
+                Encuentra tu estilo y luce increíble todos los días.
+            </p>
+            <a href="#productos" class="main-button">Comprar ahora</a>
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="benefits">
+        <div class="benefit">
+            <span>🚚</span>
+            <h3>Envíos seguros</h3>
+            <p>Recibe tus prendas en casa.</p>
+        </div>
+
+        <div class="benefit">
+            <span>✨</span>
+            <h3>Estilo único</h3>
+            <p>Prendas para cada ocasión.</p>
+        </div>
+
+        <div class="benefit">
+            <span>💗</span>
+            <h3>Calidad y moda</h3>
+            <p>Moda que te encanta.</p>
+        </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about" id="nosotros">
+        <div class="about-image"></div>
+
+        <div class="about-content">
+            <p class="subtitle">CONOCE NUESTRA HISTORIA</p>
+            <h2>Más que ropa,<br>una forma de expresarte.</h2>
+            <p>
+                En Luna Boutique creemos que cada persona tiene un estilo
+                especial. Por eso ofrecemos ropa moderna, cómoda y
+                versátil para que puedas expresar quién eres.
+            </p>
+            <p>
+                Nuestra misión es ayudarte a sentirte cómoda,
+                segura y auténtica con cada prenda.
+            </p>
+            <a href="#productos" class="secondary-button">Conoce nuestra colección</a>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="products-section" id="productos">
+
+        <div class="section-heading">
+            <p class="subtitle">DESCUBRE TU ESTILO</p>
+            <h2>Nuestra colección</h2>
+            <p>Encuentra tus prendas favoritas.</p>
+        </div>
+
+        <!-- FILTROS -->
+        <div class="filters">
+            <button class="filter-btn active" data-category="todos">Todos</button>
+            <button class="filter-btn" data-category="blusas">Blusas</button>
+            <button class="filter-btn" data-category="pantalones">Pantalones</button>
+            <button class="filter-btn" data-category="vestidos">Vestidos</button>
+            <button class="filter-btn" data-category="accesorios">Accesorios</button>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Buscar una prenda...">
+            <button id="searchButton">🔍 Buscar</button>
+        </div>
+
+        <!-- TARJETAS -->
+        <div class="products-grid" id="productsGrid">
+
+            <article class="product-card" data-category="blusas" data-name="blusa elegante">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1551163943-3f6a855d1153?w=600" alt="Blusa elegante">
+                    <span class="tag">Nuevo</span>
+                </div>
+                <div class="product-info">
+                    <h3>Blusa elegante</h3>
+                    <p>Ideal para cualquier ocasión.</p>
+                    <div class="product-bottom">
+                        <strong>$299 MXN</strong>
+                        <button class="add-button" data-name="Blusa elegante" data-price="299">Agregar +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="pantalones" data-name="jeans modernos">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Jeans modernos">
+                </div>
+                <div class="product-info">
+                    <h3>Jeans modernos</h3>
+                    <p>Comodidad para todos los días.</p>
+                    <div class="product-bottom">
+                        <strong>$450 MXN</strong>
+                        <button class="add-button" data-name="Jeans modernos" data-price="450">Agregar +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="vestidos" data-name="vestido casual">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600" alt="Vestido casual">
+                    <span class="tag">Popular</span>
+                </div>
+                <div class="product-info">
+                    <h3>Vestido casual</h3>
+                    <p>Elegancia y comodidad.</p>
+                    <div class="product-bottom">
+                        <strong>$520 MXN</strong>
+                        <button class="add-button" data-name="Vestido casual" data-price="520">Agregar +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="blusas" data-name="top de moda">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=600" alt="Top de moda">
+                </div>
+                <div class="product-info">
+                    <h3>Top de moda</h3>
+                    <p>Un básico para combinar.</p>
+                    <div class="product-bottom">
+                        <strong>$220 MXN</strong>
+                        <button class="add-button" data-name="Top de moda" data-price="220">Agregar +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="pantalones" data-name="pantalón casual">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1509551388413-e18d0ac5d495?w=600" alt="Pantalón casual">
+                </div>
+                <div class="product-info">
+                    <h3>Pantalón casual</h3>
+                    <p>Un estilo moderno y versátil.</p>
+                    <div class="product-bottom">
+                        <strong>$399 MXN</strong>
+                        <button class="add-button" data-name="Pantalón casual" data-price="399">Agregar +</button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="product-card" data-category="accesorios" data-name="bolsa elegante">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600" alt="Bolsa elegante">
+                </div>
+                <div class="product-info">
+                    <h3>Bolsa elegante</h3>
+                    <p>El complemento perfecto.</p>
+                    <div class="product-bottom">
+                        <strong>$350 MXN</strong>
+                        <button class="add-button" data-name="Bolsa elegante" data-price="350">Agregar +</button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p id="noResults" class="no-results" hidden>No encontramos productos con esa búsqueda.</p>
+
+    </section>
+
+    <!-- PROMOCIÓN -->
+    <section class="promotion">
+        <div>
+            <p>UNA FORMA DIFERENTE DE VESTIR</p>
+            <h2>Tu estilo, tus reglas.</h2>
+            <p>Encuentra algo que te haga sentir especial.</p>
+            <a href="#productos" class="main-button">Ver colección</a>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+        <div class="section-heading">
+            <p class="subtitle">ESTAMOS PARA TI</p>
+            <h2>Contáctanos</h2>
+            <p>¿Tienes alguna pregunta? Escríbenos.</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="contactName" placeholder="Tu nombre" required>
+            <input type="email" id="contactEmail" placeholder="Tu correo electrónico" required>
+            <textarea id="contactMessage" placeholder="Escribe tu mensaje..." required></textarea>
+            <button type="submit" class="main-button">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <!-- CARRITO -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Mi carrito 🛍️</h2>
+                <button id="closeCart" class="close-button" aria-label="Cerrar carrito">✕</button>
+            </div>
+
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Tu carrito está vacío.</p>
+            </div>
+
+            <div class="cart-footer">
+                <h3>Total: <span id="cartTotal">$0 MXN</span></h3>
+                <button id="checkoutButton" class="main-button">Finalizar compra</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="footer-logo">LUNA BOUTIQUE</div>
+        <p>La moda es una forma de expresar quién eres.</p>
+        <div class="social-links">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+        <p class="copyright">© 2026 Luna Boutique. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
